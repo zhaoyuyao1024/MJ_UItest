@@ -1,0 +1,31 @@
+# 超级管理员
+USERINFO:
+  NAME: 19000000001
+  PASSWORD: Ajsjf@0826
+# 外贸企业
+ENTERPRISE:
+  NAME: 13555556666
+  PASSWORD: 123456Ab.
+#  生产环境外贸企业
+ENTERPRISE_PROD:
+  NAME: 19000000068
+  PASSWORD: Aa123456_
+
+# 贸金平台链接
+# test
+URL: https://dfmjtest.jsjfsz.com/#/index
+# prod
+# URL: https://dfmj.jsjfsz.com/#/index
+
+
+# 驱动路径（可覆盖代码默认值）
+DRIVER_PATH: 'D:\\webDriver\\chromedriver.exe'
+
+# 邮件发送配置（请按需填写真实信息）
+EMAIL:
+  SMTP_HOST: 'smtp.qq.com'        # 如 smtp.qq.com / smtp.163.com / smtp.office365.com
+  SMTP_PORT: 465       # 465(SSL) 或 587(TLS)
+  USE_SSL: true        # true=SSL，false=STARTTLS
+  USER: '963834305@qq.com'             # 发件人邮箱账号
+  PASSWORD: 'umrqjxearxkybded'         # 发件人邮箱授权码/密码
+  TO: 'zhaoyuyao@szgfjt.com' # 收件人邮箱列表
